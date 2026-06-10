@@ -1,0 +1,478 @@
+body,
+.ui-page,
+.ui-content {
+    background-color: #f7f5f3 !important;
+}
+
+.ui-content {
+    background-color: #f7f5f3 !important;
+}
+
+/*style the header*/
+.main-header {
+    background-color: #f0e8e1 !important;
+    border: none !important;
+    padding: 5px 0;
+}
+
+/*style the logo to be centerd*/
+.header-logo {
+    height: 35px;
+    width: auto;
+    vertical-align: middle;
+    margin-top: 2px;
+    border-radius: 15px;
+}
+/*to style the Category pages h1*/
+.ui-content h1{
+    font-family: serif;
+    color: #5b3818;
+    text-align: center;
+    margin-bottom: -10px;
+}
+
+.custom-btn {
+    background-color: #5b3818 !important;
+    margin-top: 15px !important;
+}
+
+/*style footer*/
+.custom-footer {
+    width: 90%;
+    left: 5%;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    overflow: hidden;
+}
+
+/* normal buttons */
+.custom-footer .ui-btn {
+    background: #f0e8e1 !important;
+    color: #7a4a21 !important;
+    border: none !important;
+    text-shadow: none !important;
+}
+
+/* active button */
+.custom-footer .ui-btn-active {
+    background: #7a4a21 !important;
+    color: #f0e8e1 !important;
+}
+
+/*style panel*/
+/*close panel btn */
+.panel-li {
+    margin-top: 35px !important;
+
+}
+
+.panel-btn {
+    background-color: #5b3818 !important;
+}
+
+.mainMenu {
+    background-color: #f7f5f3 !important;
+}
+
+.mainMenu li a {
+    background-color: #f7f5f3 !important;
+    color: #5b3818 !important;
+    font-family: sans-serif !important;
+    font-size: 17px;
+    font-weight: 150;
+}
+
+.mainMenu li {
+    background-color: #f0e8e1 !important;
+    color: #5b3818 !important;
+    text-shadow: none !important;
+    font-size: 23px !important;
+    font-family: serif;
+    font-weight: 200 !important;
+}
+
+/*hero section style*/
+.hero {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+/*hero image style*/
+.hero-image {
+    width: 100%;
+    filter: brightness(80%);
+    border-radius: 20px;
+}
+
+/*overlay text position*/
+.overlay-text {
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-55%, -50%);
+    font-family: 'sans-serif';
+    color: #f0e8e1;
+}
+
+/* Title styling with shadow for better contrast */
+.hero-title {
+    font-size: 28px;
+    margin: 0;
+    text-shadow: none !important;
+
+}
+
+/* Subtitle styling */
+.hero-subtitle {
+    margin: 10px 0;
+    font-size: 15px;
+    text-shadow: none !important;
+}
+
+/* home page categories section style */
+.categories {
+    margin-top: 20px;
+}
+
+/* category-title style */
+.category-title {
+    margin-left: 10px;
+    color: #5d4037;
+    font-size: 25px;
+    font-weight: 100;
+    margin-bottom: 10px;
+    font-family: serif;
+    text-shadow: none !important;
+}
+
+
+/* list item styling*/
+.category-thumbnail-list li {
+    border: none !important;
+    margin-bottom: 15px !important;
+}
+
+/* images */
+.category-thumbnail-list img {
+    width: 100px !important;
+    height: 100px !important;
+    border-radius: 10px;
+    margin-top: 4px !important;
+    margin-left: 10px !important;
+}
+
+/* title for the category */
+.category-thumbnail-list h2 {
+    color: #5b3818 !important;
+    font-size: 20px!important;
+    font-family: serif;
+    font-weight: 100 !important;
+    margin-top: 12px !important;
+    text-shadow: none !important;
+}
+
+/* category description */
+.category-thumbnail-list p {
+    color: #000000 !important;
+    font-size: 10px !important;
+    font-weight: 200 !important;
+    text-shadow: none !important;
+    font-family: sans-serif !important;
+}
+
+/* styling the category icon */
+.category-thumbnail-list .ui-icon-carat-r:after {
+    background-color: #5b3818 !important;
+}
+
+/* remove heavy borders from jqm */
+.category-thumbnail-list .ui-btn {
+    border: none !important;
+    background: #f0e8e1 !important;
+}
+/*best seller section style*/
+.best-seller-section h3 {
+    color: #5b3818 !important;
+    font-size: 25px!important;
+    font-family: serif;
+    font-weight: 100 !important;
+    margin-bottom: 10px !important;
+    text-shadow: none !important;
+}
+
+.best-seller-section a {
+    margin-bottom: -20px;
+    margin-right: 10px;
+    font-size: 13px;
+    font-weight: 200;
+}
+
+/*best seller images*/
+/* products grid */
+.products-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.product-card {
+    width: 32%;
+}  
+
+/*style the image*/
+.product-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin-top: -10px;
+}
+
+/*style product info*/
+.product-info {
+    margin-top: 10px;
+}
+
+.product-name {
+    margin: 0;
+    font-size: 15px;
+    color: #5b3818;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.product-price {
+    margin-top: 3px;
+    font-size: 15px;
+    color: black;
+    text-align: center;
+}
+
+/* all furniture section pages*/
+
+
+/* fillter section*/
+.lr-category-bar {
+    margin-top: 10px;
+}
+
+.lr-category-bar ul li a {
+    font-size: 14px;
+}
+.lr-category-bar a{
+    font-size: 12px !important;
+    font-family: sans-serif;
+    text-shadow: none !important;
+    margin-top: 20px !important;
+}
+
+/* active button */
+.lr-category-bar .ui-btn-active {
+    background-color: #5c3a1c !important; 
+    color:  #f0e8e1 !important;
+    text-shadow: none !important;
+}
+
+/* products */
+.lr-products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+.lr-product-card {
+    width: calc(50% - 8px);
+}
+
+.lr-product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* product title */
+.lr-product-card h4 {
+    margin: 8px 0 2px;
+    color: #5c3a1c;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    text-shadow: none;
+}
+
+/* price */
+.lr-product-card p {
+    margin: 0;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    text-shadow: none;
+}
+
+/* hover effect */
+.lr-product-card img {
+    transition: transform 0.5s ease;
+}
+
+.lr-product-card:active img {
+    transform: scale(0.97);
+}
+
+/*search page*/
+.search-title{
+    color: #5b3818;
+    font-family: serif;
+    margin-top: 30px;
+}
+.search-list img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.search-list li {
+    background-color: #f0e8e1 !important;
+    margin-bottom: 10px;
+}
+
+.search-list li a {
+    background-color: #f0e8e1 !important;
+    color: #5c3a1c !important;
+    font-family: sans-serif;
+    text-shadow: none !important;
+}
+
+/*contact page*/
+.furniture-controlgroup label {
+    background: #f0e8e1 !important;
+    margin-bottom: 10px !important;
+}
+
+.furniture-controlgroup legend {
+    color: #5c3a1c;
+    margin-top: 25px;
+    font-family: serif;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.contact-form h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #5c3a1c;
+    margin-top: -20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-family: serif;
+}
+
+.contact-form label {
+    color: #5c3a1c !important;
+    font-family: sans-serif !important;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.contact-submit-btn {
+    background-color: #5c3a1c !important;
+}
+
+.social-buttons a {
+    background-color: #5c3a1c !important;
+    color: #f0e8e1 !important;
+    text-shadow: none !important;
+    border-radius: 10px 10px 10px 10px !important;
+    margin-top: 20px !important;
+    margin-left: 70px !important;
+    font-family: sans-serif;
+}
+
+/*FAQ page style*/
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    color: #5c3a1c;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/*cllapsible container*/
+.custom-faq {
+    margin-top: 30px;
+}
+
+/*to style each Q box */
+.custom-faq .ui-collapsible {
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.custom-faq .ui-collapsible-heading a {
+    background: #f0e8e1 !important;
+    color: #5c3a1c !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+}
+
+/*answer area*/
+.custom-faq,
+.ui-collapsible-content {
+    background: #f7f5f3;
+    font-size: 15px;
+    color: #5c3a1c;
+}
+
+/*to style the review page content*/
+#reviews h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #5c3a1c;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-family: serif;
+}
+
+.search-collapsible .ui-collapsible {
+    margin-bottom: 10px;
+}
+
+.search-collapsible .ui-collapsible-heading a {
+    background: #f0e8e1 !important;
+    font-size: 16px;
+    color: #5c3a1c !important;
+}
+
+.rating-controlgroup label {
+    background: #f0e8e1 !important;
+    margin-bottom: 10px !important;
+}
+
+.review-form label {
+    font-size: 20px !important;
+    color: #5c3a1c;
+    font-weight: bold;
+    font-family: serif;
+}
+
+.rating-controlgroup legend {
+    margin-top: 20px;
+    font-size: 20px !important;
+    color: #5c3a1c;
+    font-weight: bold;
+    font-family: serif;
+}
+
+.submit-review {
+    background-color: #5c3a1c !important;
+    border-radius: 30px;
+    font-family: serif;
+}

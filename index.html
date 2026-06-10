@@ -1,0 +1,1387 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, width=device-width">
+
+    <title>cozy home</title>
+
+    <!-- Framework's CSS Files -->
+    <link rel="stylesheet" href="http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+
+    <!-- Our CSS Files -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Home page -->
+    <div data-role="page" id="home">
+
+        <!--add the panel-->
+        <div data-role="panel" id="mainMenu-home" data-position="left" class="mainMenu">
+            <a href="#" data-rel="close" class="ui-btn ui-btn-right ui-icon-delete ui-btn-icon-notext 
+            ui-corner-all panel-btn">
+                close</a>
+
+            <!--listview and panel-->
+            <ul data-role="listview" class="panel-li">
+                <li><a href="#home" data-icon="home">Home</a></li>
+                <!--categories section in the panel-->
+                <li data-role="list-divider">Categories</li>
+                <li><a href="#livingroom">Living Room</a></li>
+                <li><a href="#bedroom">Bedroom</a></li>
+                <li><a href="#kitchen">Kitchen</a></li>
+                <li><a href="#kids">Kids</a></li>
+                <!--more section in the panel-->
+                <li data-role="list-divider">More</li>
+                <li><a href="#reviews" data-icon="star">Reviews</a></li>
+                <li><a href="#contact" data-icon="mail">Contact Us</a></li>
+                <li><a href="#faq" data-icon="info">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div data-role="header" data-position="fixed" class="main-header">
+            <!-- add the menu panel button in the left side-->
+            <a href="#mainMenu-home" class="ui-btn ui-btn-inline ui-icon-bars ui-btn-icon-notext 
+            ui-corner-all ui-shadow custom-btn">Menu</a>
+            <!--to add the logo in the center-->
+            <h1>
+                <img src="images/cozyhome-logo.png" alt="cozy home brown logo" class="header-logo">
+            </h1>
+            <!-- add the search button in the right side-->
+            <a href="#search" data-icon="search" data-iconpos="notext" class="custom-btn">Search</a>
+        </div>
+        <!-- End of Header -->
+
+        <div data-role="main" class="ui-content">
+            <!--hero section-->
+            <div class="hero">
+                <!--add the hero image-->
+                <img src="images/home-hero-image.jpg" alt="Cozy living room hero image" class="hero-image">
+                <!--overlay text content-->
+                <div class="overlay-text">
+                    <h2 class="hero-title">
+                        Warm & Cozy
+                    </h2>
+                    <p class="hero-subtitle">
+                        Furniture for Every Home
+                    </p>
+
+                </div>
+            </div>
+            <!--shop by category section using List Thumbnail -->
+            <section class="categories">
+
+                <h3 class="category-title"> Shop by category </h3>
+                <ul data-role="listview" data-inset="true" class="category-thumbnail-list">
+
+                    <!--living room -->
+                    <li>
+                        <a href="#livingroom">
+                            <img src="images/lr-section.jpg" alt="cozy and warm living room with sofa and table">
+                            <h2>Living Room</h2>
+                            <p>
+                                Sofas, coffee tables, and modern decor pieces
+                            </p>
+                        </a>
+                    </li>
+
+                    <!--bedroom section-->
+                    <li>
+                        <a href="#bedroom">
+                            <img src="images/br-section.jpg" alt="cozy bed room with bed and nightstand">
+                            <h2>Bedroom</h2>
+                            <p>
+                                Comfortable beds, wardrobes and more
+                            </p>
+                        </a>
+                    </li>
+                    <!--kitchen section-->
+                    <li>
+                        <a href="#kitchen">
+                            <img src="images/kitchen-section.jpg" alt="wooden kitchen cabinets and land">
+                            <h2>Kitchen</h2>
+                            <p>
+                                Elegant kitchen essentials and dining furniture
+                            </p>
+                        </a>
+                    </li>
+                    <!--kids section-->
+                    <li>
+                        <a href="#kids">
+                            <img src="images/kids-section.jpg" alt="light green kids play room">
+                            <h2>Kids</h2>
+                            <p>
+                                Cozy furniture for children's rooms
+                            </p>
+                        </a>
+                    </li>
+                </ul>
+
+            </section>
+
+            <!--best seller section-->
+            <section class="best-seller-section">
+                <!--to add the section title and Find Your Match link-->
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3>Best Seller</h3>
+                    <a href="#search">Find Your Match</a>
+                </div>
+
+                <!--JQM grid-->
+                <div class="products-grid">
+                    <!-- product 1 nightstand>-->
+                    <div class="product-card">
+                        <img src="images/br-nightstand-1.jpg" alt="Wooden nightstand">
+                        <div class="product-info">
+                            <p class="product-name">Wooden nightstand</p>
+                            <p class="product-price">120$</p>
+                        </div>
+                    </div>
+                    <!-- product 2 kids bed>-->
+                    <div class="product-card">
+                        <img src="images/kids-bed-1.jpg" alt="beige and orang kids bed ">
+                        <div class="product-info">
+                            <p class="product-name">Low-height kids bed</p>
+                            <p class="product-price">450$</p>
+                        </div>
+                    </div>
+                    <!-- product 3 coffee table>-->
+                    <div class="product-card">
+                        <img src="images/kitchen-table-2.jpg" alt="Wooden table with beige fabric chairs for 8 people">
+                        <div class="product-info">
+                            <p class="product-name">Dining table for 8 people</p>
+                            <p class="product-price">750$</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- Footer -->
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <div data-role="navbar">
+                <ul>
+                    <li>
+                        <a href="#home" data-icon="home" class="ui-btn-active">Home</a>
+                    </li>
+                    <li>
+                        <a href="#reviews" data-icon="comment">Reviews</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-icon="phone">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+    <!-- End of home page-->
+
+    <!-- livingroom page -->
+    <div data-role="page" id="livingroom">
+        <!--start header and panel-->
+        <!--add the panel-->
+        <div data-role="panel" id="mainMenu-living" data-position="left" class="mainMenu">
+            <a href="#" data-rel="close" class="ui-btn ui-btn-right ui-icon-delete ui-btn-icon-notext 
+            ui-corner-all panel-btn">
+                close</a>
+
+            <!--listview and panel-->
+            <ul data-role="listview" class="panel-li">
+                <li><a href="#home" data-icon="home">Home</a></li>
+                <!--categories section in the panel-->
+                <li data-role="list-divider">Categories</li>
+                <li><a href="#livingroom">Living Room</a></li>
+                <li><a href="#bedroom">Bedroom</a></li>
+                <li><a href="#kitchen">Kitchen</a></li>
+                <li><a href="#kids">Kids</a></li>
+                <!--more section in the panel-->
+                <li data-role="list-divider">More</li>
+                <li><a href="#reviews" data-icon="star">Reviews</a></li>
+                <li><a href="#contact" data-icon="mail">Contact Us</a></li>
+                <li><a href="#faq" data-icon="info">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div data-role="header" data-position="fixed" class="main-header">
+            <!-- add the menu panel button in the left side-->
+            <a href="#mainMenu-living" class="ui-btn ui-btn-inline ui-icon-bars ui-btn-icon-notext 
+            ui-corner-all ui-shadow custom-btn">Menu</a>
+            <!--to add the logo in the center-->
+            <h1>
+                <img src="images/cozyhome-logo.png" alt="cozy home" class="header-logo">
+            </h1>
+            <!-- add the search button in the right side-->
+            <a href="#search" data-icon="search" data-iconpos="notext" class="custom-btn">Search</a>
+        </div>
+        <!-- End of Header -->
+
+        <div data-role="main" class="ui-content">
+            <a href="#home" class="ui-btn ui-icon-carat-l
+            ui-btn-icon-notext ui-corner-all panel-btn">
+            </a>
+            <!--end of header and panel-->
+            <h1>
+                Living Room Furniture
+            </h1>
+
+            <!-- Filter nav bar -->
+            <div data-role="navbar" class="lr-category-bar">
+                <ul>
+                    <li><a href="#" class="ui-btn-active lr-filter-btn" data-filter="all">All</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="sofas">Sofas</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="tables">Tables</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="accessories">Accessories</a></li>
+                </ul>
+            </div>
+
+            <!-- living room products -->
+            <div class=" lr-products-grid">
+
+                <!-- 1-4 sofa - table - accessories-->
+                <div class="lr-product-card" data-category="accessories">
+
+                    <img src="images/lr-accessories-candel.jpg" alt="Two candles, one beige and one black.">
+                    <h4>Beige & black candles</h4>
+                    <p>15 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="tables">
+                    <img src="images/lr-green-table.jpg" alt="living room table made of stone.">
+                    <h4>Coffee Table</h4>
+                    <p>350 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="sofas">
+                    <img src="images/lr-beige-sofa.jpg" alt="Beige sofa with linen trim">
+                    <h4>Beige sofa</h4>
+                    <p>430 BD</p>
+                </div>
+                <!-- 2-4 of sofa - table - accessories-->
+                <div class="lr-product-card" data-category="accessories">
+                    <img src="images/lr-accessories-green.jpg" alt="Green flower vases">
+                    <h4>3 pcs Flower vases</h4>
+                    <p>12 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="tables">
+                    <img src="images/lr-table-dark-wood.jpg" alt="wooden coffee table">
+                    <h4>wooden Coffee Table</h4>
+                    <p>200 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="sofas">
+                    <img src="images/lr-brown-sofa.jpg" alt="Maroon L-shaped sofa">
+                    <h4>Maroon Sofa</h4>
+                    <p>650 BD</p>
+                </div>
+
+                <!-- 3-4 of sofa - table - accessories-->
+                <div class="lr-product-card" data-category="accessories">
+                    <img src="images/lr-accessories-4.jpg" alt="Brown and beige 4 pcs accessories in random shapes">
+                    <h4>4 pcs Accessories</h4>
+                    <p>99 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="tables">
+                    <img src="images/lr-wood-table-2.jpg" alt="wooden and stonee table">
+                    <h4>Wooden Coffee Table</h4>
+                    <p>370 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="sofas">
+                    <img src="images/lr-green-sofa.jpg" alt="Olive green velvet 3-seater sofa">
+                    <h4>Olive green sofa</h4>
+                    <p>240 BD</p>
+                </div>
+
+                <!-- 4-4 of sofa - table - accessories-->
+                <div class="lr-product-card" data-category="accessories">
+                    <img src="images/lr-accessories-wood.jpg" alt="wooden and stone Living room accessories">
+                    <h4>Wooden Stand</h4>
+                    <p>23 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="tables">
+                    <img src="images/lr-wood-table.jpg" alt="Glass and wood coffee table.">
+                    <h4>Glass Coffee Table.</h4>
+                    <p>210 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="sofas">
+                    <img src="images/lr-red-sofa.jpg" alt="Orange-brown sofa for 3 3-seater">
+                    <h4>Orange-brown sofa</h4>
+                    <p>188 BD</p>
+                </div>
+            </div>
+        </div>
+
+        <!--footer-->
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <div data-role="navbar">
+                <ul>
+                    <li>
+                        <a href="#home" data-icon="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#reviews" data-icon="comment">Reviews</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-icon="phone">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!--end of livingroom page-->
+    <!-- bedroom page -->
+    <div data-role="page" id="bedroom">
+
+        <!--start header and panel-->
+        <!--add the panel-->
+        <div data-role="panel" id="mainMenu-bedroom" data-position="left" class="mainMenu">
+            <a href="#" data-rel="close" class="ui-btn ui-btn-right ui-icon-delete ui-btn-icon-notext 
+            ui-corner-all panel-btn">
+                close</a>
+
+            <!--listview and panel-->
+            <ul data-role="listview" class="panel-li">
+                <li><a href="#home" data-icon="home">Home</a></li>
+                <!--categories section in the panel-->
+                <li data-role="list-divider">Categories</li>
+                <li><a href="#livingroom">Living Room</a></li>
+                <li><a href="#bedroom">Bedroom</a></li>
+                <li><a href="#kitchen">Kitchen</a></li>
+                <li><a href="#kids">Kids</a></li>
+                <!--more section in the panel-->
+                <li data-role="list-divider">More</li>
+                <li><a href="#reviews" data-icon="star">Reviews</a></li>
+                <li><a href="#contact" data-icon="mail">Contact Us</a></li>
+                <li><a href="#faq" data-icon="info">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div data-role="header" data-position="fixed" class="main-header">
+            <!-- add the menu panel button in the left side-->
+            <a href="#mainMenu-bedroom" class="ui-btn ui-btn-inline ui-icon-bars ui-btn-icon-notext 
+            ui-corner-all ui-shadow custom-btn">Menu</a>
+            <!--to add the logo in the center-->
+            <h1>
+                <img src="images/cozyhome-logo.png" alt="cozy home" class="header-logo">
+            </h1>
+            <!-- add the search button in the right side-->
+            <a href="#search" data-icon="search" data-iconpos="notext" class="custom-btn">Search</a>
+        </div>
+        <!-- End of Header -->
+
+        <div data-role="main" class="ui-content">
+            <a href="#home" class="ui-btn ui-icon-carat-l
+            ui-btn-icon-notext ui-corner-all panel-btn">
+            </a>
+            <!--end of header and panel-->
+            <h1>
+                Bedroom Furniture
+            </h1>
+
+            <!-- fillter navgation -->
+            <div data-role="navbar" class="lr-category-bar">
+                <ul>
+                    <li><a href="#" class="ui-btn-active lr-filter-btn" data-filter="all">All</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="beds">Beds</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="nightstand">Nightstand</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="wardrobe">Wardrobes</a></li>
+                </ul>
+            </div>
+
+            <!-- bedroom products -->
+            <div class=" lr-products-grid">
+
+                <!-- 1-4 beds - nightstand - wardrobe-->
+                <div class="lr-product-card" data-category="beds">
+                    <img src="images/br-bed-1.jpg" alt="Modern double bed in brown textured fabric with white pillows">
+                    <h4>Brown Bed</h4>
+                    <p>320 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="nightstand">
+                    <img src="images/br-nightstand-1.jpg"
+                        alt="Round wooden bedside table with vertical ridges and two drawers">
+                    <h4>Wooden Nightstand</h4>
+                    <p>36 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="wardrobe">
+                    <img src="images/br-wardrobe-1.jpg"
+                        alt="Full-wall built-in wardrobe in classic white with matching plaid benches">
+                    <h4>Classic White Wardrobe</h4>
+                    <p>700 BD</p>
+                </div>
+                <!-- 2-4 of beds - nightstand - wardrobe-->
+                <div class="lr-product-card" data-category="beds">
+                    <img src="images/br-bed-2.jpg"
+                        alt="Low-profile platform bed in olive green velvet with white bedding">
+                    <h4>Olive Green Bed</h4>
+                    <p>380 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="nightstand">
+                    <img src="images/br-nightstand-2.jpg"
+                        alt="Dark wood side table with a unique shape on two thick pillar legs">
+                    <h4>Wood Side Table</h4>
+                    <p>55 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="wardrobe">
+                    <img src="images/br-wardrobe-2.jpg"
+                        alt="Warm oak closet system featuring a central makeup vanity nook with an arched mirror">
+                    <h4>Wooden Wardrobe</h4>
+                    <p>540 BD</p>
+                </div>
+
+                <!-- 3-4 of beds - nightstand - wardrobe-->
+                <div class="lr-product-card" data-category="beds">
+                    <img src="images/br-bed-3.jpg"
+                        alt="Minimalist dark wood bed frame with a solid headboard and white bedding">
+                    <h4>Dark Wood Bed</h4>
+                    <p>420 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="nightstand">
+                    <img src="images/br-nightstand-3.jpg"
+                        alt="Light oak bedside table with a single drawer on a thick pedestal base">
+                    <h4>Light Wood Nightstand</h4>
+                    <p>37 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="wardrobe">
+                    <img src="images/br-wardrobe-3.jpg"
+                        alt="Modern white built-in closet featuring elegant arched central glass doors">
+                    <h4>White Wardrobe</h4>
+                    <p>1100 BD</p>
+                </div>
+
+                <!-- 4-4 of beds - nightstand - wardrobe-->
+                <div class="lr-product-card" data-category="beds">
+                    <img src="images/br-bed-4.jpg"
+                        alt="Neutral-toned bed with a large wavy scalloped headboard and matching bench">
+                    <h4>Scalloped Bed</h4>
+                    <p>540 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="nightstand">
+                    <img src="images/br-nightstand-4.jpg"
+                        alt="Rounded dark wood bedside table styled with a ceramic vase next to a bed">
+                    <h4>Dark Wood Nightstand</h4>
+                    <p>60 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="wardrobe">
+                    <img src="images/br-wardrobe-4.jpg"
+                        alt="Floor-to-ceiling wooden closet doors with woven rattan panels in a bright room">
+                    <h4>Rattan Panel Wardrobe</h4>
+                    <p>620 BD</p>
+                </div>
+            </div>
+        </div>
+
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <div data-role="navbar">
+                <ul>
+                    <li>
+                        <a href="#home" data-icon="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#reviews" data-icon="comment">Reviews</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-icon="phone">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+
+
+    </div>
+    <!--end of bedroom page-->
+    <!-- kitchen page -->
+    <div data-role="page" id="kitchen">
+        <!--start header and panel-->
+        <!--add the panel-->
+        <div data-role="panel" id="mainMenu-kitchen" data-position="left" class="mainMenu">
+            <a href="#" data-rel="close" class="ui-btn ui-btn-right ui-icon-delete ui-btn-icon-notext 
+            ui-corner-all panel-btn">
+                close</a>
+
+            <!--listview and panel-->
+            <ul data-role="listview" class="panel-li">
+                <li><a href="#home" data-icon="home">Home</a></li>
+                <!--categories section in the panel-->
+                <li data-role="list-divider">Categories</li>
+                <li><a href="#livingroom">Living Room</a></li>
+                <li><a href="#bedroom">Bedroom</a></li>
+                <li><a href="#kitchen">Kitchen</a></li>
+                <li><a href="#kids">Kids</a></li>
+                <!--more section in the panel-->
+                <li data-role="list-divider">More</li>
+                <li><a href="#reviews" data-icon="star">Reviews</a></li>
+                <li><a href="#contact" data-icon="mail">Contact Us</a></li>
+                <li><a href="#faq" data-icon="info">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div data-role="header" data-position="fixed" class="main-header">
+            <!-- add the menu panel button in the left side-->
+            <a href="#mainMenu-kitchen" class="ui-btn ui-btn-inline ui-icon-bars ui-btn-icon-notext 
+            ui-corner-all ui-shadow custom-btn">Menu</a>
+            <!--to add the logo in the center-->
+            <h1>
+                <img src="images/cozyhome-logo.png" alt="cozy home" class="header-logo">
+            </h1>
+            <!-- add the search button in the right side-->
+            <a href="#search" data-icon="search" data-iconpos="notext" class="custom-btn">Search</a>
+        </div>
+        <!-- End of Header -->
+
+        <div data-role="main" class="ui-content">
+            <a href="#home" class="ui-btn ui-icon-carat-l
+            ui-btn-icon-notext ui-corner-all panel-btn">
+            </a>
+            <!--end of header and panel-->
+            <h1>
+                Kitchen Furniture
+            </h1>
+
+            <!-- fillter navgation -->
+            <div data-role="navbar" class="lr-category-bar">
+                <ul>
+                    <li><a href="#" class="ui-btn-active lr-filter-btn" data-filter="all">All</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="cabinets">Cabinets</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="islands">Islands</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="diningtables">Dining Tables</a></li>
+                </ul>
+            </div>
+
+            <!-- bedroom products -->
+            <div class=" lr-products-grid">
+
+                <!-- 1-4 cabinets - island- diningtables-->
+                <div class="lr-product-card" data-category="cabinets">
+                    <img src="images/kitchen-cabinets-4.jpg"
+                        alt="Modern built-in kitchen cabinets with light upper units and dark wood lower units">
+                    <h4>Kitchen Cabinetry</h4>
+                    <p>320 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="islands">
+                    <img src="images/kitchen-island-4.jpg"
+                        alt="Large textured marble kitchen island with integrated seating and glass pendant lights">
+                    <h4>Marble Kitchen Island</h4>
+                    <p>240 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="diningtables">
+                    <img src="images/kitchen-table-4.jpg"
+                        alt="Dark round wood dining table with matching chairs next to sheer window curtains">
+                    <h4>Modern Dining Set</h4>
+                    <p>620 BD</p>
+                </div>
+                <!-- 2-4 cabinets - island- diningtables-->
+                <div class="lr-product-card" data-category="cabinets">
+                    <img src="images/kitchen-cabinets-3.jpg"
+                        alt="Neutral toned kitchen counter and backsplash with a sleek built-in stovetop">
+                    <h4>Kitchen Cabinetry</h4>
+                    <p>400 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="islands">
+                    <img src="images/kitchen-island-3.jpg"
+                        alt="Curved green terrazzo kitchen island with minimalist barstools and a grid backsplash">
+                    <h4>Kitchen Bar</h4>
+                    <p>300 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="diningtables">
+                    <img src="images/kitchen-table-3.jpg"
+                        alt="Small round marble dining table with modern leather chairs in a sunlit room.">
+                    <h4>Round Dining Table</h4>
+                    <p>300 BD</p>
+                </div>
+
+                <!-- 3-4 cabinets - island- diningtables-->
+                <div class="lr-product-card" data-category="cabinets">
+                    <img src="images/kitchen-cabinets-2.png"
+                        alt="Minimalist concrete kitchen island with built-in sink and light wood cabinets">
+                    <h4> Kitchen Island</h4>
+                    <p>700 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="islands">
+                    <img src="images/kitchen-island-2.jpg"
+                        alt="Rounded wooden kitchen island with a white countertop under an arched alcove">
+                    <h4>Curved Wood Island</h4>
+                    <p>400 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="diningtables">
+                    <img src="images/kitchen-table-2.jpg"
+                        alt="Light wood round dining table and chairs beneath a large woven pendant light">
+                    <h4>Round Dining Set</h4>
+                    <p>670 BD</p>
+                </div>
+
+                <!-- 4-4 cabinets - island- diningtables-->
+                <div class="lr-product-card" data-category="cabinets">
+                    <img src="images/kitchen-cabinets-1.jpg"
+                        alt="Olive green kitchen cabinetry with gold handles and a marble tile backsplash">
+                    <h4>Olive Kitchen Cabinets</h4>
+                    <p>1300 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="islands">
+                    <img src="images/kitchen-island-1.jpg"
+                        alt="Modern kitchen with a fluted wood island and full-height matching wooden pantry doors">
+                    <h4>Fluted Wood Island</h4>
+                    <p>360 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="diningtables">
+                    <img src="images/kitchen-table-1.jpg"
+                        alt="Long dark wood dining table paired with cozy, curved cream upholstered chairs">
+                    <h4>Elegant Dining Table</h4>
+                    <p>800 BD</p>
+                </div>
+            </div>
+        </div>
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <div data-role="navbar">
+                <ul>
+                    <li>
+                        <a href="#home" data-icon="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#reviews" data-icon="comment">Reviews</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-icon="phone">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+    <!--end of kitchen page-->
+    <!-- kids page -->
+    <div data-role="page" id="kids">
+        <!--start header and panel-->
+        <!--add the panel-->
+        <div data-role="panel" id="mainMenu-kids" data-position="left" class="mainMenu">
+            <a href="#" data-rel="close" class="ui-btn ui-btn-right ui-icon-delete ui-btn-icon-notext 
+            ui-corner-all panel-btn">
+                close</a>
+
+            <!--listview and panel-->
+            <ul data-role="listview" class="panel-li">
+                <li><a href="#home" data-icon="home">Home</a></li>
+                <!--categories section in the panel-->
+                <li data-role="list-divider">Categories</li>
+                <li><a href="#livingroom">Living Room</a></li>
+                <li><a href="#bedroom">Bedroom</a></li>
+                <li><a href="#kitchen">Kitchen</a></li>
+                <li><a href="#kids">Kids</a></li>
+                <!--more section in the panel-->
+                <li data-role="list-divider">More</li>
+                <li><a href="#reviews" data-icon="star">Reviews</a></li>
+                <li><a href="#contact" data-icon="mail">Contact Us</a></li>
+                <li><a href="#faq" data-icon="info">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div data-role="header" data-position="fixed" class="main-header">
+            <!-- add the menu panel button in the left side-->
+            <a href="#mainMenu-kids" class="ui-btn ui-btn-inline ui-icon-bars ui-btn-icon-notext 
+            ui-corner-all ui-shadow custom-btn">Menu</a>
+            <!--to add the logo in the center-->
+            <h1>
+                <img src="images/cozyhome-logo.png" alt="cozy home" class="header-logo">
+            </h1>
+            <!-- add the search button in the right side-->
+            <a href="#search" data-icon="search" data-iconpos="notext" class="custom-btn">Search</a>
+        </div>
+        <!-- End of Header -->
+
+        <div data-role="main" class="ui-content">
+            <a href="#home" class="ui-btn ui-icon-carat-l
+            ui-btn-icon-notext ui-corner-all panel-btn">
+            </a>
+            <!--end of header and panel-->
+            <h1>
+                Kids Room Furniture
+            </h1>
+
+            <!-- fillter navgation -->
+            <div data-role="navbar" class="lr-category-bar">
+                <ul>
+                    <li><a href="#" class="ui-btn-active lr-filter-btn" data-filter="all">All</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="kidsbeds">Beds</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="storage">Storage</a></li>
+                    <li><a href="#" class="lr-filter-btn" data-filter="playarea">Play Area</a></li>
+                </ul>
+            </div>
+
+            <!-- bedroom products -->
+            <div class=" lr-products-grid">
+
+                <!-- 1-4 beds - storage - playroom-->
+                <div class="lr-product-card" data-category="kidsbeds">
+                    <img src="images/kids-bed-1.jpg"
+                        alt="Light wood toddler bed with integrated safety rails in a warm, neutral room">
+                    <h4>kids Bed</h4>
+                    <p>180 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="storage">
+                    <img src="images/kids-storage-yellow.jpg"
+                        alt="Muted yellow built-in kids wardrobe with under-bed storage baskets on the floor">
+                    <h4>Yellow Storage</h4>
+                    <p>300 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="playarea">
+                    <img src="images/kids-play-1.jpg"
+                        alt="Colorful kids playroom featuring a built-in slide, climbing structure, and small table">
+                    <h4>Colorful Play Room</h4>
+                    <p>750 BD</p>
+                </div>
+                <!-- 2-4 beds - storage - playroom-->
+                <div class="lr-product-card" data-category="kidsbeds">
+                    <img src="images/kids-bed-2.jpg"
+                        alt="Two-tier wooden bunk bed with integrated storage steps and pink accents">
+                    <h4>Modern Bunk Bed</h4>
+                    <p>450 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="storage">
+                    <img src="images/kids-storage-blue.jpg"
+                        alt="Custom slate blue storage wardrobe with a hidden cutout seating nook for kids">
+                    <h4>Storage</h4>
+                    <p>260 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="playarea">
+                    <img src="images/kids-play-2.jpg"
+                        alt="Low wooden house-frame bed featuring an attached mini slide and play platform">
+                    <h4>Wooden Activity Bed</h4>
+                    <p>380 BD</p>
+                </div>
+
+                <!-- 3-4 beds - storage - playroom-->
+                <div class="lr-product-card" data-category="kidsbeds">
+                    <img src="images/kids-bed-3.jpg"
+                        alt="Minimalist light wood crib set against a beige wall with a vintage floor lamp">
+                    <h4>Wooden Baby Crib</h4>
+                    <p>260 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="storage">
+                    <img src="images/kids-storage-light-blue.jpg"
+                        alt="White low-profile toy storage cubbies attached to a matching study desk and floating shelves">
+                    <h4>Storage Desk Unit</h4>
+                    <p>180 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="playarea">
+                    <img src="images/kids-play-3.jpg"
+                        alt="Kids activity corner featuring a built-in wooden desk and a circular reading tunnel cutout">
+                    <h4>Built-in Play Desk</h4>
+                    <p>240 BD</p>
+                </div>
+
+                <!-- 4-4 beds - storage - playroom-->
+                <div class="lr-product-card" data-category="kidsbeds">
+                    <img src="images/kids-bed-4.jpg"
+                        alt="Simple low-profile wooden bed frame in a warm, monochrome beige nursery">
+                    <h4>Low Kids Bed</h4>
+                    <p>120 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="storage">
+                    <img src="images/kids-storage-beige.jpg"
+                        alt="Minimalist custom wooden cubby shelving unit built into a wall next to fluffy cloud pendant lights">
+                    <h4>Grid Wall Shelving</h4>
+                    <p>230 BD</p>
+                </div>
+
+                <div class="lr-product-card" data-category="playarea">
+                    <img src="images/kids-play-4.jpg"
+                        alt="Large wooden indoor play structure with a mini slide, ball pit, and matching table set">
+                    <h4>Multi-Activity Playroom</h4>
+                    <p>800 BD</p>
+                </div>
+            </div>
+        </div>
+
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <div data-role="navbar">
+                <ul>
+                    <li>
+                        <a href="#home" data-icon="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#reviews" data-icon="comment">Reviews</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-icon="phone">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!--end of kids page-->
+    <!-- search page-->
+    <div data-role="page" id="search">
+        <!--start header and panel-->
+        <!--add the panel-->
+        <div data-role="panel" id="mainMenu-search" data-position="left" class="mainMenu">
+            <a href="#" data-rel="close" class="ui-btn ui-btn-right ui-icon-delete ui-btn-icon-notext 
+            ui-corner-all panel-btn">
+                close</a>
+
+            <!--listview and panel-->
+            <ul data-role="listview" class="panel-li">
+                <li><a href="#home" data-icon="home">Home</a></li>
+                <!--categories section in the panel-->
+                <li data-role="list-divider">Categories</li>
+                <li><a href="#livingroom">Living Room</a></li>
+                <li><a href="#bedroom">Bedroom</a></li>
+                <li><a href="#kitchen">Kitchen</a></li>
+                <li><a href="#kids">Kids</a></li>
+                <!--more section in the panel-->
+                <li data-role="list-divider">More</li>
+                <li><a href="#reviews" data-icon="star">Reviews</a></li>
+                <li><a href="#contact" data-icon="mail">Contact Us</a></li>
+                <li><a href="#faq" data-icon="info">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div data-role="header" data-position="fixed" class="main-header">
+            <!-- add the menu panel button in the left side-->
+            <a href="#mainMenu-search" class="ui-btn ui-btn-inline ui-icon-bars ui-btn-icon-notext 
+            ui-corner-all ui-shadow custom-btn">Menu</a>
+            <!--to add the logo in the center-->
+            <h1>
+                <img src="images/cozyhome-logo.png" alt="cozy home" class="header-logo">
+            </h1>
+            <!-- add the search button in the right side-->
+            <a href="#search" data-icon="search" data-iconpos="notext" class="custom-btn">Search</a>
+        </div>
+        <!-- End of Header -->
+
+        <div data-role="main" class="ui-content">
+            <a href="#home" class="ui-btn ui-icon-carat-l
+            ui-btn-icon-notext ui-corner-all panel-btn">
+            </a>
+            <!--end of header and panel-->
+            <h2 class="search-title">
+                Find your perfect furniture
+            </h2>
+
+            <!--search list-->
+            <ul data-role="listview" data-inset="true" data-filter="true" data-filter-placeholder="Search furniture...."
+                class="search-list">
+
+                <!--product 1 -->
+                <li>
+                    <a href="#kids">
+                        <img src="images/kids-storage-blue.jpg" alt="Kids Storage blue ">
+                        <h2> Blue Storage </h2>
+                        <p> Kids Room </p>
+                    </a>
+                </li>
+                <!--product 2 -->
+                <li>
+                    <a href="#livingroom">
+                        <img src="images/lr-accessories-candel.jpg" alt="Two candles, one beige and one black">
+                        <h2> Beige & black candles </h2>
+                        <p> Living Room </p>
+                    </a>
+                </li>
+                <!--product 3 -->
+                <li>
+                    <a href="#bedroom">
+                        <img src="images/br-nightstand-4.jpg"
+                            alt="Rounded dark wood bedside table styled with a ceramic vase next to a bed">
+                        <h2> Dark Wood Nightstand </h2>
+                        <p> Bedroom </p>
+                    </a>
+                </li>
+                <!--product 4 -->
+                <li>
+                    <a href="#kitchen">
+                        <img src="images/kitchen-island-3.jpg"
+                            alt="Curved green terrazzo kitchen island with minimalist barstools and a grid backsplash">
+                        <h2> Kitchen Bar Island </h2>
+                        <p> Kitchen </p>
+                    </a>
+                </li>
+                <!--product 5 -->
+                <li>
+                    <a href="#bedroom">
+                        <img src="images/br-bed-3.jpg"
+                            alt="Minimalist dark wood bed frame with a solid headboard and white bedding">
+                        <h2> Dark Wood Bed </h2>
+                        <p> Bedroom </p>
+                    </a>
+                </li>
+                <!--product 6 -->
+                <li>
+                    <a href="#kids">
+                        <img src="images/kitchen-cabinets-4.jpg"
+                            alt="Modern built-in kitchen cabinets with light upper units and dark wood lower units">
+                        <h2>Kitchen Cabinetry</h2>
+                        <p>Kitchen</p>
+                    </a>
+                </li>
+                <!--product 7 -->
+                <li>
+                    <a href="#kids">
+                        <img src="images/lr-accessories-green.jpg" alt="Green flower vases">
+                        <h2>3 pcs Flower vases</h2>
+                        <p>Living Room</p>
+                    </a>
+                </li>
+                <!--product 8 -->
+                <li>
+                    <a href="#kids">
+                        <img src="images/br-nightstand-3.jpg"
+                            alt="Light oak bedside table with a single drawer on a thick pedestal base">
+                        <h2>Light Wood Nightstand</h2>
+                        <p>Bedroom</p>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <!--Footer-->
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <div data-role="navbar">
+                <ul>
+                    <li>
+                        <a href="#home" data-icon="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#reviews" data-icon="comment">Reviews</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-icon="phone">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- contact page -->
+    <div data-role="page" id="contact">
+        <!--start header and panel-->
+        <!--add the panel-->
+        <div data-role="panel" id="mainMenu-contact" data-position="left" class="mainMenu">
+            <a href="#" data-rel="close" class="ui-btn ui-btn-right ui-icon-delete ui-btn-icon-notext 
+            ui-corner-all panel-btn">
+                close</a>
+
+            <!--listview and panel-->
+            <ul data-role="listview" class="panel-li">
+                <li><a href="#home" data-icon="home">Home</a></li>
+                <!--categories section in the panel-->
+                <li data-role="list-divider">Categories</li>
+                <li><a href="#livingroom">Living Room</a></li>
+                <li><a href="#bedroom">Bedroom</a></li>
+                <li><a href="#kitchen">Kitchen</a></li>
+                <li><a href="#kids">Kids</a></li>
+                <!--more section in the panel-->
+                <li data-role="list-divider">More</li>
+                <li><a href="#reviews" data-icon="star">Reviews</a></li>
+                <li><a href="#contact" data-icon="mail">Contact Us</a></li>
+                <li><a href="#faq" data-icon="info">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div data-role="header" data-position="fixed" class="main-header">
+            <!-- add the menu panel button in the left side-->
+            <a href="#mainMenu-contact" class="ui-btn ui-btn-inline ui-icon-bars ui-btn-icon-notext 
+            ui-corner-all ui-shadow custom-btn">Menu</a>
+            <!--to add the logo in the center-->
+            <h1>
+                <img src="images/cozyhome-logo.png" alt="cozy home" class="header-logo">
+            </h1>
+            <!-- add the search button in the right side-->
+            <a href="#search" data-icon="search" data-iconpos="notext" class="custom-btn">Search</a>
+        </div>
+        <!-- End of Header -->
+
+        <div data-role="main" class="ui-content">
+            <a href="#home" class="ui-btn ui-icon-carat-l
+            ui-btn-icon-notext ui-corner-all panel-btn">
+            </a>
+            <!--end of header and panel-->
+            <form method="post" action="demoform.php" class="contact-form">
+                <div class="ui-field-contain">
+                    <h1>Contact Us</h1>
+                    <!-- name -->
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" name="fullname" id="fullname" placeholder=" Enter your full name " required>
+
+                    <!--email-->
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" placeholder=" Enter your email " required>
+
+                    <!--phone number-->
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" name="phone" id="phone" placeholder=" Enter your Phone Number" required>
+
+                    <!--furniture types-->
+                    <fieldset data-role="controlgroup" class="furniture-controlgroup">
+
+                        <legend>
+                            Furniture Type Interested In:
+                        </legend>
+
+                        <!--livingroom-->
+                        <label for="livingroom-form">Living Room</label>
+                        <input type="checkbox" name="furniture" id="livingroom-form" value="livingroom">
+
+                        <!--bedroom-->
+                        <label for="bedroom-form">Bedroom</label>
+                        <input type="checkbox" name="furniture" id="bedroom-form" value="bedroom">
+
+                        <!--kitchen-->
+                        <label for="kitchen-form">Kitchen</label>
+                        <input type="checkbox" name="furniture" id="kitchen-form" value="kitchen">
+
+                        <!--kids-->
+                        <label for="kids-form">Kids</label>
+                        <input type="checkbox" name="furniture" id="kids-form" value="kids">
+
+                    </fieldset>
+                    <!--message-->
+                    <label for="message">Message:</label>
+
+                    <textarea name="message" id="message" placeholder="Write your request here..."></textarea>
+                </div>
+                <!--submit button-->
+                <input type="submit" value="Send" class="ui-btn ui-btn-b contact-submit-btn">
+            </form>
+            <div data-role="controlgroup" data-type="horizontal" class="social-buttons">
+                <a href="#" class="ui-btn ui-corner-all ui-shadow ui-icon-plus ui-btn-icon-left">Add us on Facebook</a>
+                <a href="#" class="ui-btn ui-corner-all ui-shadow ui-icon-plus ui-btn-icon-left">Add us on Instagram</a>
+            </div>
+
+
+        </div>
+
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <div data-role="navbar">
+                <ul>
+                    <li>
+                        <a href="#home" data-icon="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#reviews" data-icon="comment">Reviews</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-icon="phone" class="ui-btn-active">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+    <!--end of contact page-->
+    <!-- about page -->
+    <div data-role="page" id="faq">
+
+        <!--start header and panel-->
+        <!--add the panel-->
+        <div data-role="panel" id="mainMenu-faq" data-position="left" class="mainMenu">
+            <a href="#" data-rel="close" class="ui-btn ui-btn-right ui-icon-delete ui-btn-icon-notext 
+            ui-corner-all panel-btn">
+                close</a>
+
+            <!--listview and panel-->
+            <ul data-role="listview" class="panel-li">
+                <li><a href="#home" data-icon="home">Home</a></li>
+                <!--categories section in the panel-->
+                <li data-role="list-divider">Categories</li>
+                <li><a href="#livingroom">Living Room</a></li>
+                <li><a href="#bedroom">Bedroom</a></li>
+                <li><a href="#kitchen">Kitchen</a></li>
+                <li><a href="#kids">Kids</a></li>
+                <!--more section in the panel-->
+                <li data-role="list-divider">More</li>
+                <li><a href="#reviews" data-icon="star">Reviews</a></li>
+                <li><a href="#contact" data-icon="mail">Contact Us</a></li>
+                <li><a href="#faq" data-icon="info">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div data-role="header" data-position="fixed" class="main-header">
+            <!-- add the menu panel button in the left side-->
+            <a href="#mainMenu-faq" class="ui-btn ui-btn-inline ui-icon-bars ui-btn-icon-notext 
+            ui-corner-all ui-shadow custom-btn">Menu</a>
+            <!--to add the logo in the center-->
+            <h1>
+                <img src="images/cozyhome-logo.png" alt="cozy home" class="header-logo">
+            </h1>
+            <!-- add the search button in the right side-->
+            <a href="#search" data-icon="search" data-iconpos="notext" class="custom-btn">Search</a>
+        </div>
+        <!-- End of Header -->
+
+        <div data-role="main" class="ui-content">
+            <a href="#home" class="ui-btn ui-icon-carat-l
+            ui-btn-icon-notext ui-corner-all panel-btn">
+            </a>
+            <!--end of header and panel-->
+            <h2 class="section-title">Frequently Asked Questions</h2>
+
+
+            <!-- JQuery Mobile Collapsible Set -->
+            <div data-role="collapsible-set" data-theme="a" data-content-theme="a" class="custom-faq">
+
+                <!-- Question ١-->
+                <div data-role="collapsible">
+                    <h3>How long does shipping take?</h3>
+                    <p>We deliver your cozy furniture within 3 to 5 business days across all regions in Bahrain.</p>
+                </div>
+
+                <!-- Question 2 -->
+                <div data-role="collapsible">
+                    <h3>What is your return policy?</h3>
+                    <p>You can return any item within 14 days of purchase, provided it is in its original condition and
+                        packaging.</p>
+                </div>
+
+                <!-- Question 3 -->
+                <div data-role="collapsible">
+                    <h3>What materials do you use?</h3>
+                    <p>At Cozy Home, we use premium solid wood and sustainable fabrics to ensure both comfort and
+                        durability for your home.</p>
+                </div>
+
+                <!-- Question 4 -->
+                <div data-role="collapsible">
+                    <h3>Do you offer custom furniture?</h3>
+                    <p>Yes! We can customize certain pieces to fit your specific space and style. Please contact our
+                        team for more details.</p>
+                </div>
+                <!-- Question 5 -->
+                <div data-role="collapsible">
+                    <h3>Is your kids furniture safe for toddlers? </h3>
+                    <p>Absolutely! Our professional team provides free assembly for items like beds, wardrobes, and
+                        kitchen islands at the time of delivery</p>
+                </div>
+                <!-- Question 6 -->
+                <div data-role="collapsible">
+                    <h3>Can i customize the color of my sofa? </h3>
+                    <p>Many of our pieces, such as the Modern Sofa ($1299),
+                        come in various fabric options. Contact us to see our full catalog of colors.</p>
+                </div>
+                <!-- Question 7 -->
+                <div data-role="collapsible">
+                    <h3>Do you provide a warranty?</h3>
+                    <p>Yes, we provide a 2-year warranty on all furniture frames and structures to give you peace of
+                        mind with your purchase.
+                    </p>
+                </div>
+                <!-- Question 8 -->
+                <div data-role="collapsible">
+                    <h3>How should I care wooden furniture? </h3>
+                    <p>Absolutely! Our professional team provides free assembly for items like beds, wardrobes, and
+                        kitchen islands at the time of delivery</p>
+                </div>
+                <!-- Question 9 -->
+                <div data-role="collapsible">
+                    <h3>What payment methods do you accept?
+                    </h3>
+                    <p>We accept all major credit cards, debit cards, and secure online payments through our web app.
+                    </p>
+                </div>
+                <!-- Question 10 -->
+                <div data-role="collapsible">
+                    <h3>Can I visit a showroom ? </h3>
+                    <p>While we are a digital-first store, we have a viewing gallery where you can experience the
+                        quality of our "Warm & Cozy" collections in person</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <div data-role="navbar">
+                <ul>
+                    <li>
+                        <a href="#home" data-icon="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#reviews" data-icon="comment" class="ui-btn-active">Reviews</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-icon="phone">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+
+    </div>
+    <!--end of about page-->
+    <!-- reviews page -->
+    <div data-role="page" id="reviews">
+
+        <!--start header and panel-->
+        <!--add the panel-->
+        <div data-role="panel" id="mainMenu-reviews" data-position="left" class="mainMenu">
+            <a href="#" data-rel="close" class="ui-btn ui-btn-right ui-icon-delete ui-btn-icon-notext 
+            ui-corner-all panel-btn">
+                close</a>
+
+            <!--listview and panel-->
+            <ul data-role="listview" class="panel-li">
+                <li><a href="#home" data-icon="home">Home</a></li>
+                <!--categories section in the panel-->
+                <li data-role="list-divider">Categories</li>
+                <li><a href="#livingroom">Living Room</a></li>
+                <li><a href="#bedroom">Bedroom</a></li>
+                <li><a href="#kitchen">Kitchen</a></li>
+                <li><a href="#kids">Kids</a></li>
+                <!--more section in the panel-->
+                <li data-role="list-divider">More</li>
+                <li><a href="#reviews" data-icon="star">Reviews</a></li>
+                <li><a href="#contact" data-icon="mail">Contact Us</a></li>
+                <li><a href="#faq" data-icon="info">FAQ</a></li>
+            </ul>
+        </div>
+
+        <div data-role="header" data-position="fixed" class="main-header">
+            <!-- add the menu panel button in the left side-->
+            <a href="#mainMenu-reviews" class="ui-btn ui-btn-inline ui-icon-bars ui-btn-icon-notext 
+            ui-corner-all ui-shadow custom-btn">Menu</a>
+            <!--to add the logo in the center-->
+            <h1>
+                <img src="images/cozyhome-logo.png" alt="cozy home" class="header-logo">
+            </h1>
+            <!-- add the search button in the right side-->
+            <a href="#search" data-icon="search" data-iconpos="notext" class="custom-btn">Search</a>
+        </div>
+        <!-- End of Header -->
+
+        <div data-role="main" class="ui-content">
+            <a href="#home" class="ui-btn ui-icon-carat-l
+            ui-btn-icon-notext ui-corner-all panel-btn">
+            </a>
+            <!--end of header and panel-->
+            <!--search contant (title)-->
+            <h2>Customer Reviews</h2>
+            <!-- collapsible set -->
+            <div data-role="collapsibleset" data-theme="a" data-content-theme="a" class="search-collapsible">
+                <div data-role="collapsible">
+                    <h1>⭐⭐⭐⭐⭐ Perfect Living Room Set - Marwa Ali</h1>
+                    <p>The furniture quality is amazing and the design fits perfectly with my living room. Very
+                        comfortable and stylish!</p>
+                </div>
+                <div data-role="collapsible">
+                    <h1>⭐⭐⭐⭐ Great Website Experience - Abdulaziz Ahmed</h1>
+                    <p>The website is very easy to use and clean.</p>
+                </div>
+                <div data-role="collapsible">
+                    <h1>⭐⭐⭐⭐ Great Quality and Finish - Jood AlaHamad </h1>
+                    <p>I really love the wood finish. It feels strong, modern, and worth the price.</p>
+                </div>
+
+                <div data-role="collapsible">
+                    <h1>⭐⭐⭐⭐⭐ Cozy and Beautiful Design - Ahmed S</h1>
+                    <p>Cozy Home really matches its name. The furniture makes my home feel warm and elegant.</p>
+                </div>
+                <div data-role="collapsible">
+                    <h1>⭐⭐⭐⭐⭐Fast Delivery & Good Service - Alaa Salem</h1>
+                    <p>Delivery was quick and the customer service was very helpful. Highly recommended!</p>
+                </div>
+            </div>
+            <!--to add new review (form)-->
+            <h2> Write a Review</h2>
+            <form method="post" action="demoform.php" class="review-form">
+                <!--add the name-->
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" placeholder="Enter your Name">
+
+                <!--title-->
+                <label for="title">Review Title:</label>
+                <input type="text" name="title" id="title" placeholder="Enter review title">
+
+                <!--Rating-->
+                <fieldset data-role="controlgroup" class="rating-controlgroup">
+                    <legend>Rating:</legend>
+                    <!--add reviwe rating stars-->
+                    <!--1 star-->
+                    <label for="r1">⭐</label>
+                    <input type="radio" name="rating" id="r1" value="1">
+                    <!--2 stars-->
+                    <label for="r2">⭐⭐</label>
+                    <input type="radio" name="rating" id="r2" value="2">
+                    <!--3 stars-->
+                    <label for="r3">⭐⭐⭐</label>
+                    <input type="radio" name="rating" id="r3" value="3">
+                    <!--4 stars-->
+                    <label for="r4">⭐⭐⭐⭐</label>
+                    <input type="radio" name="rating" id="r4" value="4">
+                    <!--5 stars-->
+                    <label for="r5">⭐⭐⭐⭐⭐</label>
+                    <input type="radio" name="rating" id="r5" value="5">
+                </fieldset>
+                <!--to add a comment-->
+                <label for="comment">Comment:</label>
+                <textarea name="comment" id="comment" placeholder="Write your review..."></textarea>
+                <!--to add the submit button-->
+                <button type="submit" class="ui-btn ui-btn-b submit-review">
+                    Submit Review
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Footer -->
+        <div data-role="footer" data-position="fixed" class="custom-footer">
+            <div data-role="navbar">
+                <ul>
+                    <li>
+                        <a href="#home" data-icon="home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#reviews" data-icon="comment" class="ui-btn-active">Reviews</a>
+                    </li>
+                    <li>
+                        <a href="#contact" data-icon="phone">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+    <!--end of reviews page-->
+
+
+    <!-- APIs js scripts -->
+    <script src="http://code.jquery.com/jquery-1.11.3.min.js"></script>
+    <script src="http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+    <script type="text/javascript" src="cordova.js"></script>
+
+    <!-- Our js Scripts -->
+    <script type="text/javascript" src="script.js"></script>
+
+</body>
+
+</html>
